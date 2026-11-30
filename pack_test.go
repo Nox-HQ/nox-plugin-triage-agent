@@ -48,8 +48,8 @@ func TestLoadPack_EmbeddedPack(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if p.version != "v0.1.0" {
-		t.Errorf("version = %q, want v0.1.0", p.version)
+	if p.version != "v0.2.0" {
+		t.Errorf("version = %q, want v0.2.0", p.version)
 	}
 	classes := []vulnClass{classInjection, classCryptoSecrets, classAuthentication, classAuthorization,
 		classInfoExposure, classMassAssignment, classOther}
