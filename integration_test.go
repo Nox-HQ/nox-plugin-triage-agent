@@ -87,7 +87,7 @@ func TestTriage_AIPassIsEnrichmentOnly(t *testing.T) {
 	md := ai[0].GetMetadata()
 	want := map[string]string{
 		"ai_verdict": "false_positive", "ai_provider": "fake", "ai_model": "fake-model",
-		"pack_version": "v0.1.0", "cached": "false",
+		"pack_version": "v0.2.0", "cached": "false",
 	}
 	for k, v := range want {
 		if md[k] != v {
